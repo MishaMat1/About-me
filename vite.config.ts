@@ -9,7 +9,9 @@ export default defineConfig({
     tailwindcss(),
   ],
 
-  base: "/About-me/",
+  base: process.env.GITHUB_ACTIONS
+  ? "/About-me/"
+  : "/",
 
     resolve: {
   alias: {
