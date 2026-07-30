@@ -14,13 +14,13 @@ export function MyWork() {
             <h1 id="works" className="text-5xl font-bold text-center mb-10">My works</h1>
             <div className="flex justify-center gap-10 mb-10">
                 <button className={activeTab === "All" ?
-                    "text-[#00a8c6] border-b-3 border-[#00a8c6] text-3xl" : "text-3xl cursor-pointer"} 
+                    "active_btn" : "not_active_btn"} 
                     onClick={() => setActiveTab("All")}>All</button>
                 <button className={activeTab === "Web Design" ?
-                    "text-[#00a8c6] border-b-3 border-[#00a8c6] text-3xl" : "text-3xl cursor-pointer"}  
+                    "active_btn" : "not_active_btn"}  
                     onClick={() => setActiveTab("Web Design")}>Web Design</button>
                 <button className={activeTab === "Web Applications" ?
-                    "text-[#00a8c6] border-b-3 border-[#00a8c6] text-3xl" : "text-3xl cursor-pointer"} 
+                    "active_btn" : "not_active_btn"} 
                      onClick={() => setActiveTab("Web Applications")}>Web Applications</button>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto mb-10">

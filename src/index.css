@@ -132,3 +132,11 @@
 .programming {
   @apply px-4 py-1.5 text-sm font-medium text-white border border-[#00a8c6] rounded-lg;
 }
+
+.active_btn {
+  @apply text-[#00a8c6] border-b-3 border-[#00a8c6] text-2xl md:text-3xl
+}
+
+.not_active_btn {
+  @apply text-2xl md:text-3xl cursor-pointer
+}
