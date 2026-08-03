@@ -8,7 +8,7 @@ export function Introduction() {
           Hello!
         </h1>
         <h2 className="text-5xl font-bold mb-10">
-          I`m <span className="text-[#00a8c6]">Matviiv Mykhailo.</span>
+          I`m <span className="text-[#00a8c6]">MishaMat.</span>
         </h2>
         <p className="text-2xl font-light text-slate-300 mb-10 tracking-wide">
           Novice Web Developer
